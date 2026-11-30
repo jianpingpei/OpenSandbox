@@ -1,0 +1,32 @@
+{"event": "negative", "variant": "missing", "status": 400, "code": "SANDBOX::INVALID_PARAMETER", "topLevelKeys": ["code", "message"], "unchanged": true}
+{"event": "negative", "variant": "missing_probe", "status": 400, "code": "SANDBOX::INVALID_PARAMETER", "topLevelKeys": ["code", "message"], "unchanged": true}
+{"event": "negative", "variant": "blank", "status": 400, "code": "SANDBOX::INVALID_PARAMETER", "topLevelKeys": ["code", "message"], "unchanged": true}
+{"event": "template", "status": 201, "SucceededSeconds": 67.21, "injectExecd": false, "execdField": false, "EXECD_INIT": false, "indexKeyMatches": true, "probeMatches": true, "entrypointMatches": true, "ca": false}
+{"event": "native_running", "seconds": 12.327}
+{"event": "sandbox_cr", "phase": null, "conditions": {"ResourceResolved": "True", "Ready": "True"}, "poolConditions": {"InfraReady": "True", "RegistryReady": "True", "RuntimeReady": "True", "CapacityAvailable": "True"}, "infraComponents": ["egress"]}
+{"event": "endpoint", "port": 49983, "code": 200, "schemeInAddress": false, "headerNames": ["OpenSandbox-Ingress-To"]}
+{"event": "guest_health", "port": 49983, "status": 204}
+{"event": "control_delete", "status": 204}
+{"event": "native_running", "seconds": 1.045}
+{"event": "sandbox_cr", "phase": null, "conditions": {"ResourceResolved": "True", "Ready": "True"}, "poolConditions": {"InfraReady": "True", "RegistryReady": "True", "RuntimeReady": "True", "CapacityAvailable": "True"}, "infraComponents": ["egress"]}
+{"event": "endpoint", "port": 49983, "code": 200, "schemeInAddress": false, "headerNames": ["OpenSandbox-Ingress-To"]}
+{"event": "guest_health", "port": 49983, "status": 204}
+{"event": "endpoint", "port": 44772, "code": 200, "schemeInAddress": false, "headerNames": ["OpenSandbox-Ingress-To"]}
+{"event": "guest_health", "port": 44772, "status": 503}
+{"event": "init", "code": 204, "version": "0.8.0"}
+{"event": "guest_C3", "status": 200, "exitCode": 0, "terminal": true, "envdCount": 1, "execdCount": 0, "EXECD_INIT": false, "listener44772": false, "listener49983": true, "tcpTables": 2}
+{"event": "renew", "code": 200, "readback": 200, "exactExpiry": true}
+{"event": "control_delete", "status": 204}
+{"event": "config", "explicitExecdImage": true, "execdRunAsInit": "omitted", "explicitExecdSigningKeyFile": false, "shimSHA256": "0c3402b6a73695655fdb40abf96344259ad853363ce1d5cd510c62389a775cbc"}
+{"event": "adapter", "operation": "create", "outcome": "ambiguous_or_unavailable", "status": "503", "duration_ms": "30170", "error_code": "sandbox_readiness_failed", "postFailureNativeGet": 404}
+{"event": "adapter", "operation": "create", "outcome": "ambiguous_or_unavailable", "status": "503", "duration_ms": "275", "error_code": "envd_init_failed", "postFailureNativeGet": 404}
+{"event": "sdk_first", "observation": {"event": "package", "version": "2.62.1"}}
+{"event": "sdk_first", "observation": {"event": "sdk_error", "stage": "create", "error": "ServiceBusyException", "codes": ["503"], "seconds": 30.248}}
+{"event": "sdk_second", "observation": {"event": "package", "version": "2.62.1"}}
+{"event": "sdk_second", "observation": {"event": "sdk_error", "stage": "create", "error": "ServiceBusyException", "codes": ["503"], "seconds": 0.335}}
+{"event": "built_cr", "phase": "Succeeded", "manifestDigest": "7795dabcefebde752ee2cdd63625f8da67680ffa8853972fa93ed62d5d101d41", "indexKeyEqualsTemplateID": true}
+{"event": "builder_log", "nonempty": true, "containsGuestReadyMessage": false, "linesWithExecd": 0}
+{"event": "builder_pods_available", "count": 1}
+{"event": "native_cleanup", "templateDelete": 204, "templateGet": 404, "controlSandboxGet": 404, "originalResourceUIDs": true}
+{"event": "artifact_cleanup", "sourceIndexByteIdentical": true, "restoredEtags": true, "templateIndexRemoved": true, "perBuildObjectsRemoved": 5}
+{"event": "cluster_restored", "originalDeploymentSpecAndUID": true, "originalPodUIDAndImageID": true, "readyReplicas": 1, "originalMountedConfig": true, "originalConfigMap": true, "singleReadyFastletSameUID": true, "originalPoolSpec": true, "originalResourceUIDs": true, "originalResourceCount": 3, "privateServerPodRemoved": true, "taskCacheRemoved": true, "prototypeImageTagsRemoved": true}

@@ -1,0 +1,32 @@
+{
+  "apiVersion": "sandbox.fast.io/v1alpha2",
+  "kind": "SandboxTemplate",
+  "metadata": {
+    "name": "tpl-0c1181f9-d3b8-4186-abef-21b884308056"
+  },
+  "spec": {
+    "entrypoint": [
+      "/usr/local/bin/envd",
+      "-isnotfc",
+      "-no-cgroups",
+      "-verbose"
+    ],
+    "image": "<redacted>",
+    "indexKey": "tpl-0c1181f9-d3b8-4186-abef-21b884308056",
+    "kernel": "vmlinux.bin",
+    "machine": {
+      "memory": "512Mi",
+      "vcpu": "1"
+    },
+    "output": {
+      "format": "native",
+      "publish": "<redacted>",
+      "publishSecretRef": "<redacted>",
+      "rootfsSize": "4Gi"
+    },
+    "readiness": {
+      "probe": "cmd://curl -sf -o /dev/null <scheme-and-authority>/health",
+      "warmupSeconds": 1
+    }
+  }
+}

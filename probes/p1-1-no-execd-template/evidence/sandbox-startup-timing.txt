@@ -1,0 +1,7 @@
+P1-1 Linux KVM | 2026-11-30 UTC | same template reference and runtime sandbox UID
+2026-11-30T07:43:46.549443877Z  sandbox parked for async image delivery  
+2026-11-30T07:43:46.549511592Z  firecracker artifact delivery attempt started  
+2026-11-30T07:43:46.575458695Z  firecracker agent pull started  
+2026-11-30T07:44:17.429466818Z  firecracker agent pull completed  elapsed=30.854079326s
+2026-11-30T07:44:20.858556364Z  sandbox artifacts delivered; booting runtime  
+2026-11-30T07:44:25.829464918Z  firecracker sandbox created  total=4.970439594s rootfs=4.793919762s rootfsMiB=5120.0 infra=130.713635ms launch=21.740387ms configure=6.432071ms boot=1.580775ms

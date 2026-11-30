@@ -1,0 +1,10 @@
+{
+  "preexistingTemplateAndFastletCacheAgree": true,
+  "previousGoldenManifestCandidatesForSource": 1,
+  "checkpointManifestsExcluded": true,
+  "originalManifestSHA256": "1d6225f6ef84713c80bfe68381db62399993dc7f9acfd0d3909eb8dc918e99fc",
+  "legacySourceIndexRestoredToOriginalManifest": true,
+  "legacySourceIndexTimestamp": "rewritten at restoration; original timestamp unavailable",
+  "testTemplateIndexAbsent": true,
+  "testBuildObjectsRemoved": 5
+}

@@ -1,0 +1,38 @@
+{
+  "deploymentUIDEqual": true,
+  "deploymentSpecEqual": true,
+  "originalSpecSHA256": "b8105506e881e9bce9ad8b8152beb69d7267a0aa8e78a5b9b2ff551a9ab4666f",
+  "restoredSpecSHA256": "b8105506e881e9bce9ad8b8152beb69d7267a0aa8e78a5b9b2ff551a9ab4666f",
+  "configMapDataEqual": true,
+  "mountedConfigBytesEqual": true,
+  "desiredReplicas": 1,
+  "readyReplicas": 1,
+  "originalImage": "server:metadata-e2e-f44561a",
+  "restoredImage": "server:metadata-e2e-f44561a",
+  "originalImageID": [
+    "sha256:3701c191ede264fe24adc9347ecd65fa0a4e7de0ca956577e4a053aab7ae3278"
+  ],
+  "restoredImageID": [
+    "sha256:3701c191ede264fe24adc9347ecd65fa0a4e7de0ca956577e4a053aab7ae3278"
+  ],
+  "imageIDEqual": true,
+  "catalogDumpEqual": true,
+  "sandboxAndTemplateUIDsEqual": true,
+  "preexistingObjects": 3,
+  "poolMin": 1,
+  "poolMax": 1,
+  "readyFastlets": 1,
+  "readyFastletUIDsEqual": true,
+  "scopedPrototypeReplicaSetRemoved": true,
+  "prototypeImageTagsRemoved": true,
+  "testOnlyNodeImageCacheRemoved": true,
+  "configMapDataSHA256Before": "8044ec7f4597758f36cd9483b7428945a80c9a93aa51305d10cff20b9e83b90f",
+  "configMapDataSHA256After": "8044ec7f4597758f36cd9483b7428945a80c9a93aa51305d10cff20b9e83b90f",
+  "runtimeConfig": {
+    "profile": "kubernetes",
+    "fastpathPool": "firecracker-egress-pool",
+    "templateMitmCAConfigured": false,
+    "formatUsed": "native",
+    "deploymentImagePullPolicy": "IfNotPresent"
+  }
+}

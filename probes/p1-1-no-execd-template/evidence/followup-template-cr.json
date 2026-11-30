@@ -1,0 +1,26 @@
+{
+  "apiVersion": "sandbox.fast.io/v1alpha2",
+  "kind": "SandboxTemplate",
+  "metadata": {
+    "name": "<template-id>"
+  },
+  "spec": {
+    "image": "<envd-only-image>",
+    "indexKey": "<template-id>",
+    "entrypoint": [
+      "/usr/local/bin/envd",
+      "-isnotfc",
+      "-no-cgroups",
+      "-verbose"
+    ],
+    "readiness": {
+      "probe": "cmd://curl -sf -o /dev/null http://<guest-loopback>:49983/health",
+      "warmupSeconds": 1
+    }
+  },
+  "status": {
+    "phase": "Succeeded",
+    "artifactDigest": "7795dabcefebde752ee2cdd63625f8da67680ffa8853972fa93ed62d5d101d41",
+    "manifestRef": "<published-manifest>"
+  }
+}
