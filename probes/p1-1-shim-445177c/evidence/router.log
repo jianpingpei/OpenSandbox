@@ -1,0 +1,15 @@
+time=2026-12-03T01:13:32.009+08:00 level=INFO msg=listening role=router addr=127.0.0.1:18082 health_path=/healthz
+time=2026-12-03T01:13:32.269+08:00 level=INFO msg="router request" status=200 duration_ms=0
+time=2026-12-03T01:13:32.285+08:00 level=INFO msg="router request" status=200 duration_ms=0
+time=2026-12-03T01:14:12.829+08:00 level=INFO msg="router request" status=503 duration_ms=21
+time=2026-12-03T01:14:12.844+08:00 level=INFO msg="router request" status=503 duration_ms=13
+time=2026-12-03T01:18:30.141+08:00 level=INFO msg="router request" status=200 duration_ms=0
+time=2026-12-03T01:19:23.432+08:00 level=INFO msg="router request" status=200 duration_ms=108
+time=2026-12-03T01:19:23.473+08:00 level=INFO msg="router request" status=200 duration_ms=38
+time=2026-12-03T01:19:23.497+08:00 level=INFO msg="router request" status=200 duration_ms=19
+time=2026-12-03T01:19:23.520+08:00 level=INFO msg="router request" status=200 duration_ms=19
+time=2026-12-03T01:19:23.542+08:00 level=INFO msg="router request" status=200 duration_ms=17
+time=2026-12-03T01:19:23.555+08:00 level=INFO msg="router request" status=200 duration_ms=9
+time=2026-12-03T01:19:23.590+08:00 level=INFO msg="router request" status=200 duration_ms=32
+time=2026-12-03T01:19:28.239+08:00 level=INFO msg="router request" status=404 duration_ms=10
+time=2026-12-03T01:19:53.823+08:00 level=INFO msg=stopped role=router
