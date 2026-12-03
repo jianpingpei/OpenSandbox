@@ -1,0 +1,9 @@
+{"run": "run1_zero_delay", "ts": "2026-12-02T17:14:12Z", "event": "sdk_package", "name": "e2b", "version": "2.62.1"}
+{"run": "run1_zero_delay", "ts": "2026-12-02T17:14:12Z", "event": "checkpoint_1_create", "status": "PASS", "elapsed_s": 0.322, "sandbox_id": "fsb-ad624b93-9fa1-4ad9-9f52-ef2cc931f3a7", "envd_version": "0.8.0"}
+{"run": "run1_zero_delay", "ts": "2026-12-02T17:14:12Z", "event": "checkpoint_2_command", "status": "FAIL", "error": "SandboxUnreachableException: Service Unavailable", "router_statuses": [503, 503], "router_durations_ms": [21, 13]}
+{"run": "run2_after_get_running", "ts": "2026-12-02T17:19:22Z", "event": "sdk_package", "name": "e2b", "version": "2.62.1"}
+{"run": "run2_after_get_running", "ts": "2026-12-02T17:19:22Z", "event": "checkpoint_1_create", "status": "PASS", "elapsed_s": 0.376, "sandbox_id": "fsb-1b879f15-c1c3-400b-bbf5-dec626cd27f3", "envd_version": "0.8.0"}
+{"run": "run2_after_get_running", "ts": "2026-12-02T17:19:23Z", "event": "native_get_convergence", "initial_state": "Pending", "states_seen": ["Pending", "Running"], "polls": 8, "converge_ms": 857.3}
+{"run": "run2_after_get_running", "ts": "2026-12-02T17:19:23Z", "event": "checkpoint_2_command", "status": "PASS", "elapsed_s": 0.111, "exit_code": 0, "stdout": "ubuntu\n/home/ubuntu\ne2b-kvm-445177c-ok\n", "nonzero_exit_code": 7, "nonzero_stdout": "nonzero-out\n"}
+{"run": "run2_after_get_running", "ts": "2026-12-02T17:19:23Z", "event": "checkpoint_3_files", "status": "PASS", "elapsed_s": 0.117, "path": "/home/ubuntu/e2b-probe.txt", "bytes_1": 58, "bytes_2": 9, "stat": "ubuntu:ubuntu 644 9"}
+{"run": "run2_after_get_running", "ts": "2026-12-02T17:19:28Z", "event": "checkpoint_4_kill", "status": "PASS", "kill_s": 0.055, "native_404_s": 1.581, "states_seen": ["Stopping"], "post_kill_read_error": "FileNotFoundException: Not Found", "cr_absent": true}

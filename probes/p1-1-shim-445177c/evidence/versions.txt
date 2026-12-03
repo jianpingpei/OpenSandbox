@@ -1,0 +1,17 @@
+P1-1 + fork e2b-shim (445177c) warm-template KVM rerun, 2026-12-03 (UTC 2026-12-02T17:10-17:20).
+server_prototype_repo=local worktree proto/p1-1-no-execd-template
+server_prototype_base=a46553cc19a321a0ab200569ff149d7c80050b3e
+server_prototype_commit=48b0ead2a0d2648ba22c877383e95a00c0b3648a
+server_schema_py_sha256=3b462036b831fc7612651d4b798509596c14bb56b54d6eb89285fbd6c3a5bb1b
+server_template_service_py_sha256=39978698e0e149c0b16fa9f0d4e5e284bb412e88a500c7ebcde9a24bb063e651
+shim_fork_repo=https://github.com/hpliStartAgain/OpenSandbox
+shim_fork_commit=445177cb73ea17a9182cb0f2870a11a3c5df2a30
+shim_go_version=go1.26.3 linux/amd64 (CGO_ENABLED=0)
+shim_binary_sha256=1b88557f0657404f00025c195779c06814ddbde2d4c9e8a20823a4d223b3d29c
+e2b_sdk=e2b==2.62.1 (PyPI unmodified, Python 3.12-slim container)
+envd_version=0.8.0 (verified via X-Envd-Version on /init and Sandbox._envd_version)
+envd_source_image_id=sha256:92e52ecb240abc346becda680e6b5449de7185d730d75ff4801072e94f6de41e
+host_arch=x86_64
+host_kernel=6.8.0-138-generic
+kubernetes_server=v1.36.1
+firecracker_version=v1.16.1

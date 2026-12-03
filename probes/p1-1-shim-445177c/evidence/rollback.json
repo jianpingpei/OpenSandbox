@@ -1,0 +1,44 @@
+{
+  "matched": true,
+  "proto_pods": [],
+  "snapshot": {
+    "deploy_uid": "c8ed3f84-fe57-4115-a6fc-5a45becd846b",
+    "deploy_image": "opensandbox/server:metadata-e2e-f44561a",
+    "server_pods": [
+      {
+        "name": "opensandbox-server-c45b857cc-gf9rs",
+        "uid": "acb57bee-3a64-4038-b193-1e31798f8b05",
+        "imageID": "docker.io/library/import-2026-11-18@sha256:3701c191ede264fe24adc9347ecd65fa0a4e7de0ca956577e4a053aab7ae3278"
+      }
+    ],
+    "pool_capacity": {
+      "bufferMax": 0,
+      "bufferMin": 0,
+      "poolMax": 1,
+      "poolMin": 1
+    },
+    "fastlet_pods": [
+      {
+        "name": "firecracker-egress-pool-fastlet-m5sqr",
+        "uid": "20c3b5a6-7772-456e-aebc-cd7d48b351ba",
+        "ready": true
+      }
+    ],
+    "templates": [
+      {
+        "name": "envd-only-egress-probe",
+        "uid": "67a814e9-7f90-4139-86b2-f0c12b185f73"
+      },
+      {
+        "name": "envd-only-probe",
+        "uid": "e2b3b5d7-7f03-4cc8-8c0b-233172cdf619"
+      }
+    ],
+    "sandboxes": [
+      {
+        "name": "envd-acr-sbx",
+        "uid": "918522f0-8262-41c7-8f2b-75a68ac86037"
+      }
+    ]
+  }
+}

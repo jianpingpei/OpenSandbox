@@ -1,0 +1,8 @@
+{
+  "templateId": "tpl-928779fc-3058-4c47-9004-5cdb5159cf78",
+  "tplBuildSeconds": 56.539,
+  "warmRunSeconds": 38.447,
+  "artifactDigest": "3a8125b62ce734995fa9a9627a19453f8e4af8612eb90c8d3254c338c995ab36",
+  "manifestRef": "s3://sandbox-images/publish/3a8125b62ce73499/manifest.json",
+  "guestUbuntuCheck": "uid=1000(ubuntu) gid=1000(ubuntu) groups=1000(ubuntu),4(adm),20(dialout),24(cdrom),25(floppy),27(sudo),29(audio),30(dip),44(video),46(plugdev)\ndrwxr-x--- 2 ubuntu ubuntu 4096 Dec  2 17:11 /home/ubuntu"
+}
