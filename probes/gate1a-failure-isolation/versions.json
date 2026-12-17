@@ -1,0 +1,110 @@
+{
+  "run_id": "g1a-20261215-9e52eb",
+  "host": {
+    "uname": "Linux 6.8.0-149-generic x86_64",
+    "kind_context": "kind-fsb",
+    "kvm_device": true
+  },
+  "shim": {
+    "repo": "https://github.com/hpliStartAgain/OpenSandbox",
+    "commit": "a89203caee32cd42ad519f16e6b0d9482ba85627",
+    "patch": "02-fix.patch (OpenSandbox #3661)",
+    "patch_sha256": "4db3e0f48fbb376cdf787a80a504c7782b3f121fc16b6dcdf6a4d8719cdc15b8",
+    "mode": "serve (single-replica, RequireOpen=true)",
+    "shim_binary_sha256": "d91cdd8ab48f071fc6defdabf61e8b57241ed3acf679bb3f5145444974ace3ce",
+    "go_version": "go version go1.26.11 linux/amd64",
+    "source_tarball_sha256": "319408688f665535829141255587000ace532920ec53816f8952cfd71f559d11"
+  },
+  "server": {
+    "repo": "https://github.com/jianpingpei/OpenSandbox",
+    "commit": "48b0ead2a0d2648ba22c877383e95a00c0b3648a",
+    "base_image": "opensandbox/server:metadata-e2e-f44561a",
+    "proto_image": "gate1a-proto:g1a-9e52eb",
+    "source_tarball_sha256": "63d7bdf4f2d05b723c1e407e406523e13979afe006fa88047d362e5c1b6e750f"
+  },
+  "client": {
+    "python_image": "python:3.12-slim",
+    "python_image_id": "sha256:25c5b8011a3425a140bf5fa73be0feabd3c0d5b323eecb19dc02437a368ae075",
+    "e2b_sdk_version": "2.62.1",
+    "retries": 0,
+    "E2B_CONNECTION_RETRIES": "0"
+  },
+  "template": {
+    "source_image_id": "sha256:92e52ecb240abc346becda680e6b5449de7185d730d75ff4801072e94f6de41e",
+    "source_repo_digests": [
+      "sha256:8b462814d1f3a867404540f765ab29b10b7e79d335319cf25d827ca525e6ac06"
+    ],
+    "expected_envd_version": "0.8.0",
+    "injectExecd": false,
+    "template_id": "tpl-68a99fe3-58b8-4367-bc5b-687f5b87cd20",
+    "artifact_digest": "50bf98cf1067e41bdce309652b6e3e1b754d45b02451438967d8841666662102"
+  },
+  "cluster_components": {
+    "fast-sandbox-controller-5b49d57c4d-687tj": [
+      {
+        "name": "manager",
+        "image": "docker.io/opensandbox/fsb-controller:metadata-e2e-f44561a",
+        "imageID": "docker.io/library/import-2026-11-18@sha256:5105a03cb0a07232444343dc84221b24cc3ede8583bf47138da52149fe04d256"
+      }
+    ],
+    "firecracker-runtime-ggl5s": [
+      {
+        "name": "firecracker-agent",
+        "image": "docker.io/opensandbox/fsb-firecracker-runtime:metadata-e2e-f44561a",
+        "imageID": "docker.io/library/import-2026-11-18@sha256:38d53086f007e9ddcc473bca527d57178d4083b394efb56936e959adb0255aa2"
+      },
+      {
+        "name": "janitor",
+        "image": "docker.io/opensandbox/fsb-janitor:metadata-e2e-f44561a",
+        "imageID": "docker.io/library/import-2026-11-18@sha256:a7052e2f5d5a909f65947a40a23648a0215d8ec30c4fa040ff345dfa5cece82b"
+      }
+    ],
+    "opensandbox-ingress-gateway-7c88b8fbc5-wp9n6": [
+      {
+        "name": "main",
+        "image": "docker.io/opensandbox/ingress:metadata-e2e-f44561a",
+        "imageID": "docker.io/library/import-2026-11-18@sha256:ebc385b8b8e389829bbe5c9e260bd580989e5abeaa266cbfeb567401a17d5135"
+      }
+    ],
+    "opensandbox-server-c45b857cc-gf9rs": [
+      {
+        "name": "main",
+        "image": "docker.io/opensandbox/server:metadata-e2e-f44561a",
+        "imageID": "docker.io/library/import-2026-11-18@sha256:3701c191ede264fe24adc9347ecd65fa0a4e7de0ca956577e4a053aab7ae3278"
+      }
+    ],
+    "envd-only-pool-fastlet-pwx45": [
+      {
+        "name": "fastlet",
+        "image": "docker.io/opensandbox/fsb-fastlet:metadata-e2e-f44561a",
+        "imageID": "docker.io/library/import-2026-11-18@sha256:7616621ecc1f691d6b87cdfa5789f702adb9a43f270abf69b2a23c1c147afcf7"
+      },
+      {
+        "name": "fastlet-proxy",
+        "image": "docker.io/opensandbox/fsb-fastlet-proxy:metadata-e2e-f44561a",
+        "imageID": "docker.io/library/import-2026-11-18@sha256:0a720114bf4b7c00d36b58e733e200c0ac360d4a8efaad16441a56d685ab6a67"
+      }
+    ],
+    "firecracker-egress-pool-fastlet-bpsql": [
+      {
+        "name": "egress",
+        "image": "docker.io/opensandbox/egress:metadata-e2e-f44561a",
+        "imageID": "docker.io/library/import-2026-11-18@sha256:ab6c504b1b1b6df7f82926096fd9ca50c1e24a55fef51d33e3c383017a67cade"
+      },
+      {
+        "name": "fastlet",
+        "image": "docker.io/opensandbox/fsb-fastlet:metadata-e2e-f44561a",
+        "imageID": "docker.io/library/import-2026-11-18@sha256:7616621ecc1f691d6b87cdfa5789f702adb9a43f270abf69b2a23c1c147afcf7"
+      },
+      {
+        "name": "fastlet-proxy",
+        "image": "docker.io/opensandbox/fsb-fastlet-proxy:metadata-e2e-f44561a",
+        "imageID": "docker.io/library/import-2026-11-18@sha256:0a720114bf4b7c00d36b58e733e200c0ac360d4a8efaad16441a56d685ab6a67"
+      }
+    ]
+  },
+  "firecracker_version": "Firecracker v1.16.1",
+  "fast_sandbox_pr_454_included": false,
+  "fast_sandbox_pr_454_note": "Shared kind-fsb cluster runs opensandbox/fsb-fastlet:metadata-e2e-f44561a without #454.",
+  "s3_before_object_count": 59
+}

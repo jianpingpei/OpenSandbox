@@ -1,0 +1,62 @@
+=== T3 Round 1 fsb-1bd73694-79c5-4441-93d3-9ce6c8fac134 (71323276-3d4f-4bdb-abf5-510124a68871) ===
+---SERIAL---
+=== T3 Round 1 fsb-a0be37eb-b8a6-4a48-938e-ec153a2b3b04 (5d8800a8-a253-482b-92e2-875b973f5952) ===
+3705434 /firecracker --id 5d8800a8-a253-482b-92e2-875b973f --start-time-us 865240297285 --start-time-cpu-us 6016 --parent-cpu-time-us 5487 --api-sock /api.sock --log-path /fc.log
+---SERIAL---
+T3_START run=1 pid=613
+T3_SENT_TERM run=1
+T3_CHECK run=1 step=1 alive=0 cnt=0 0
+SANDBOX_HEARTBEAT
+T3_CHECK run=1 step=2 alive=0 cnt=0 0
+T3_CHECK run=1 step=3 alive=0 cnt=0 0
+T3_CHECK run=1 step=4 alive=0 cnt=0 0
+T3_CHECK run=1 step=5 alive=0 cnt=0 0
+T3_CHECK run=1 step=6 alive=0 cnt=0 0
+SANDBOX_HEARTBEAT
+T3_CHECK run=1 step=7 alive=0 cnt=0 0
+T3_CHECK run=1 step=8 alive=0 cnt=0 0
+T3_CHECK run=1 step=9 alive=0 cnt=0 0
+T3_CHECK run=1 step=10 alive=0 cnt=0 0
+T3_CHECK run=1 step=11 alive=0 cnt=0 0
+SANDBOX_HEARTBEAT
+T3_CHECK run=1 step=12 alive=0 cnt=0 0
+=== T3 Round 2 fsb-a2844d6b-3352-4a62-b9ae-6b0b28ed2bef (bffc6039-b072-4f36-8cff-719f5dd477f7) ===
+3705596 /firecracker --id bffc6039-b072-4f36-8cff-719f5dd4 --start-time-us 865260232555 --start-time-cpu-us 7549 --parent-cpu-time-us 6362 --api-sock /api.sock --log-path /fc.log
+---SERIAL---
+T3_START run=2 pid=613
+T3_SENT_TERM run=2
+T3_CHECK run=2 step=1 alive=0 cnt=0 0
+SANDBOX_HEARTBEAT
+T3_CHECK run=2 step=2 alive=0 cnt=0 0
+T3_CHECK run=2 step=3 alive=0 cnt=0 0
+T3_CHECK run=2 step=4 alive=0 cnt=0 0
+T3_CHECK run=2 step=5 alive=0 cnt=0 0
+T3_CHECK run=2 step=6 alive=0 cnt=0 0
+SANDBOX_HEARTBEAT
+T3_CHECK run=2 step=7 alive=0 cnt=0 0
+T3_CHECK run=2 step=8 alive=0 cnt=0 0
+T3_CHECK run=2 step=9 alive=0 cnt=0 0
+T3_CHECK run=2 step=10 alive=0 cnt=0 0
+T3_CHECK run=2 step=11 alive=0 cnt=0 0
+SANDBOX_HEARTBEAT
+T3_CHECK run=2 step=12 alive=0 cnt=0 0
+=== T3 Round 3 fsb-fa3bcf12-2741-45cb-b561-af924bb6ba5a (13237924-e769-4fcc-8eea-e40af18007cc) ===
+3705757 /firecracker --id 13237924-e769-4fcc-8eea-e40af180 --start-time-us 865280143070 --start-time-cpu-us 6355 --parent-cpu-time-us 5682 --api-sock /api.sock --log-path /fc.log
+---SERIAL---
+T3_START run=3 pid=613
+T3_SENT_TERM run=3
+T3_CHECK run=3 step=1 alive=0 cnt=0 0
+SANDBOX_HEARTBEAT
+T3_CHECK run=3 step=2 alive=0 cnt=0 0
+T3_CHECK run=3 step=3 alive=0 cnt=0 0
+T3_CHECK run=3 step=4 alive=0 cnt=0 0
+T3_CHECK run=3 step=5 alive=0 cnt=0 0
+T3_CHECK run=3 step=6 alive=0 cnt=0 0
+SANDBOX_HEARTBEAT
+T3_CHECK run=3 step=7 alive=0 cnt=0 0
+T3_CHECK run=3 step=8 alive=0 cnt=0 0
+T3_CHECK run=3 step=9 alive=0 cnt=0 0
+T3_CHECK run=3 step=10 alive=0 cnt=0 0
+T3_CHECK run=3 step=11 alive=0 cnt=0 0
+SANDBOX_HEARTBEAT
+T3_CHECK run=3 step=12 alive=0 cnt=0 0

@@ -1,0 +1,123 @@
+{
+  "run_id": "g1a-20261215-9e52eb",
+  "natural_reclamation": {
+    "T2_500_init_rounds": 3,
+    "T2b_400_init_rounds": 1,
+    "T2b_500_metrics_rounds": 1
+  },
+  "manual_or_explicit_cleanup": {
+    "T0_rounds_sdk_kill": 3,
+    "T1_rounds_sdk_kill": 3,
+    "T3_rounds_explicit_sdk_kill": 3,
+    "T5_rounds_explicit_delete_retained_cr_after_ttl": 3,
+    "control_b_sandboxes_killed": 6,
+    "T3_pilot": 1,
+    "warmup": 1,
+    "T4_native_delete_rounds": 3
+  },
+  "original_baseline_comparison": {
+    "originalSandboxTemplatePoolUIDsPreserved": true,
+    "originalServerPodUIDPreserved": true,
+    "systemDeploymentsDaemonSetsConfigMapsUnchanged": true,
+    "poolCapacity": {
+      "bufferMax": 0,
+      "bufferMin": 0,
+      "poolMax": 1,
+      "poolMin": 1
+    },
+    "storageInventoryRestored": true,
+    "sourceIndexByteIdentical": true,
+    "removedS3Objects": 6,
+    "testTemplateRemoved": true,
+    "testPodRemoved": true,
+    "testSecretRemoved": true,
+    "testCacheRemoved": true,
+    "testImagesRemoved": true,
+    "firecrackerNodeDirsMatchBaseline": true,
+    "remoteTempDirRemoved": true,
+    "strayProcesses": []
+  },
+  "leftovers": [],
+  "natural_reclamation_ids": [
+    {
+      "scenario": "T2",
+      "round": 1,
+      "sandbox_id": "fsb-4bce4f38-3380-4f41-9caa-c832db07a155",
+      "seconds": 1.43
+    },
+    {
+      "scenario": "T2",
+      "round": 2,
+      "sandbox_id": "fsb-65218d18-7c2f-4a69-8b4c-39b8c6481bb9",
+      "seconds": 1.272
+    },
+    {
+      "scenario": "T2",
+      "round": 3,
+      "sandbox_id": "fsb-826113ad-1751-4666-a323-3ebb90311440",
+      "seconds": 1.46
+    },
+    {
+      "scenario": "T2b_400_init",
+      "round": 1,
+      "sandbox_id": "fsb-8fb1f124-0bd8-45b2-8030-444f43bf9197",
+      "seconds": 1.304
+    },
+    {
+      "scenario": "T2b_500_metrics",
+      "round": 1,
+      "sandbox_id": "fsb-fe8a3ca1-f89a-44fd-8344-d5282a04a61f",
+      "seconds": 1.229
+    }
+  ],
+  "explicit_cleanup_ids": [
+    "fsb-d88a4e19-a530-4996-9f45-c57251239a70",
+    "fsb-4527ec9a-1035-4a7c-b129-44985986cbce",
+    "fsb-e5a73de3-114c-4404-97f2-7d3a4df27dc4",
+    "fsb-bda6d85b-24a9-4df7-8498-19ddf20f4e60",
+    "fsb-255bbc09-25ba-4155-9969-a3a32fadec8c",
+    "fsb-fa8e78ea-58ca-4b90-b83b-eb4ba87e932d",
+    "fsb-e34ea1d3-e3f1-44e7-8cca-019b7d3cbdae",
+    "fsb-1bd73694-79c5-4441-93d3-9ce6c8fac134",
+    "fsb-a0be37eb-b8a6-4a48-938e-ec153a2b3b04",
+    "fsb-a2844d6b-3352-4a62-b9ae-6b0b28ed2bef",
+    "fsb-fa3bcf12-2741-45cb-b561-af924bb6ba5a",
+    "fsb-974674d4-c1f9-4475-8447-a39016e1a8cf",
+    "fsb-3e883152-0097-49fd-aa0c-cbd73d6eaccc",
+    "fsb-f4e0c007-37cb-42c5-bee1-7dbc4bbd5658",
+    "fsb-15fbbcce-53c0-4ccc-9c96-ea42f81fa560",
+    "fsb-4669cd1f-6f72-4f9e-adca-525a8bc60e14",
+    "fsb-66cde62d-7817-42fc-b6b2-bddafe48d1ab",
+    "fsb-bb72d2d9-a4dc-43bc-a0f4-003796200659",
+    "fsb-29df9b39-3b5d-45b6-8022-4ed2d0f2427f",
+    "fsb-062701a2-6682-482d-bca6-925f1274b646"
+  ],
+  "control_b_ids": [
+    "fsb-15fbbcce-53c0-4ccc-9c96-ea42f81fa560",
+    "fsb-4669cd1f-6f72-4f9e-adca-525a8bc60e14",
+    "fsb-66cde62d-7817-42fc-b6b2-bddafe48d1ab",
+    "fsb-bb72d2d9-a4dc-43bc-a0f4-003796200659",
+    "fsb-29df9b39-3b5d-45b6-8022-4ed2d0f2427f",
+    "fsb-062701a2-6682-482d-bca6-925f1274b646"
+  ],
+  "reclamation_after_native_delete": [
+    {
+      "scenario": "T4",
+      "round": 1,
+      "sandbox_id": "fsb-53efaac6-69be-4041-a5b8-07b70eeb4368",
+      "seconds": 1.275
+    },
+    {
+      "scenario": "T4",
+      "round": 2,
+      "sandbox_id": "fsb-44646ef5-77d1-45be-bcbb-a42ccc79a7d1",
+      "seconds": 1.447
+    },
+    {
+      "scenario": "T4",
+      "round": 3,
+      "sandbox_id": "fsb-c03058e9-cb16-475a-88ce-fd63d2eea22a",
+      "seconds": 1.444
+    }
+  ]
+}
